@@ -324,9 +324,17 @@ h1 {
     width: 80vw;
     margin-bottom: -30px;
   }
+  .about{
+    padding: 0 50px;
+  }
   .logo,
   .top.inner .logo {
     font-size: 40px;
+  }
+  .bar{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
   }
   .grid3,
   .photos {
