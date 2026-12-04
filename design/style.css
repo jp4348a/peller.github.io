@@ -128,6 +128,7 @@ h1 {
   grid-template-columns: repeat(3, 1fr);
   gap: 24px;
 }
+
 .grid3 a {
   display: block;
   aspect-ratio: 1;
@@ -255,7 +256,7 @@ h1 {
   display: flex;
   justify-content: space-between;
   margin: 64px 0 24px;
-  font-size: 28px;
+  font-size: 21px;
   font-weight: 600;
 }
 .pn a {
@@ -284,7 +285,7 @@ h1 {
   width: max-content;
   color: var(--yellow);
   font:
-    400 24px/1.5 "Fredoka",
+    400 18px/1.5 "Fredoka",
     sans-serif;
   text-decoration: none;
   border-bottom: 5px solid var(--yellow);
@@ -314,6 +315,7 @@ h1 {
   }
   .ov {
     font-size: 22px;
+    opacity: 1;
   }
   .logo img {
     width: 70vw;
@@ -329,7 +331,8 @@ h1 {
   .grid3,
   .photos {
     grid-template-columns: 1fr;
-    gap: 12px;
+    gap: 24px;
+    padding: 0 50px;
   }
   .meta,
   .about,
