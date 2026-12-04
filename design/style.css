@@ -5,6 +5,21 @@
   --ph: #fff;
   --band: rgba(255, 202, 27, 0.6);
 }
+
+.delayed-asset {
+  opacity: 0; /* Start completely invisible */
+  animation: fadeIn 0.8s ease-in forwards;
+  animation-delay: 2.9s; /* Wait 2.5 seconds before appearing */
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
 * {
   box-sizing: border-box;
 }
