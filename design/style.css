@@ -5,7 +5,9 @@
   --ph: #fff;
   --band: rgba(255, 202, 27, 0.6);
 }
-
+#playPauseBtn{
+  display:none;
+}
 .delayed-asset {
   opacity: 0; /* Start completely invisible */
   animation: fadeIn 0.8s ease-in forwards;
@@ -318,6 +320,9 @@ h1 {
 @media (max-width: 700px) {
   body {
     font-size: 16px;
+  }
+  #playPauseBtn{
+  display:block;
   }
   h1 {
     font-size: 30px;
