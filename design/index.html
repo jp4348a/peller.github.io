@@ -48,6 +48,7 @@
     </header>
     <main class="wrap">
       <video
+        id="myVideo"
         autoplay
         muted
         class="video"
@@ -64,6 +65,63 @@
           <a href="assets/hero.mp4">Download it</a>.
         </p>
       </video>
+      <button id="playPauseBtn" class="media-btn" aria-label="Play">
+  <!-- Play Icon -->
+  <svg id="playIcon" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://w3.org">
+    <path d="M8 5.14V19.14L19 12.14L8 5.14Z" fill="#ffca1b"/>
+  </svg>
+  <!-- Pause Icon (hidden by default) -->
+  <svg id="pauseIcon" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://w3.org" style="display: none;">
+    <path d="M6 19H10V5H6V19ZM14 5V19H18V5H14Z" fill="#ffca1b"/>
+  </svg>
+</button>
+
+<style>
+  .media-btn {
+    background: transparent;
+    border: none;
+    padding: 0;
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.15s ease, opacity 0.15s ease;
+  }
+
+  .media-btn:hover {
+    opacity: 0.85;
+    transform: scale(1.08);
+  }
+</style>
+
+<script>
+  const btn = document.getElementById('playPauseBtn');
+  const playIcon = document.getElementById('playIcon');
+  const pauseIcon = document.getElementById('pauseIcon');
+  // Optional: link to your video/audio element
+  const media = document.getElementById('myVideo');
+
+  let isPlaying = false;
+
+  btn.addEventListener('click', () => {
+    isPlaying = !isPlaying;
+
+    if (isPlaying) {
+      playIcon.style.display = 'none';
+      pauseIcon.style.display = 'block';
+      btn.setAttribute('aria-label', 'Pause');
+      media.play();
+    } else {
+      playIcon.style.display = 'block';
+      pauseIcon.style.display = 'none';
+      btn.setAttribute('aria-label', 'Play');
+      media.pause();
+    }
+  });
+</script>
+
       <h1 class="center">Check Out My Work!</h1>
       <div class="grid3">
         <a class="ph" href="la2028.html" aria-label="Los Angeles 2028 Olympics"
